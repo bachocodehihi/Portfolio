@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do Quy Bach | Flutter Mobile Developer Portfolio & CV</title>
+    <meta name="description" content="Portfolio and Resume of Do Quy Bach, a passionate Flutter Mobile Developer Intern specialized in high-performance GIS, real-time communications, and Clean Architecture.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BACKGROUND EFFECTS -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span> Bach.dev <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-nav" id="btn-view-cv">
+                    <i class="fa-solid fa-file-pdf"></i> View & Print CV
+                </button>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-links">
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+            <li>
+                <button class="btn btn-primary btn-block" id="btn-view-cv-mobile">
+                    <i class="fa-solid fa-file-pdf"></i> View & Print CV
+                </button>
+            </li>
+        </ul>
+    </div>
+
+    <!-- MAIN PORTFOLIO CONTENT -->
+    <main class="portfolio-view" id="portfolio-view">
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge">Open for Internship & Work</div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Do Quy Bach</span> 👋
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span class="typewriter" id="typewriter"></span>
+                    </h2>
+                    <p class="hero-description">
+                        A final-year Software Engineering student specialized in crafting high-performance, real-time mobile applications using <strong>Flutter</strong> and robust backends. Driven by clean code, clean architecture, and seamless user experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore Projects <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            Get In Touch <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/bachocodehihi" target="_blank" class="social-link" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:quybach2611@gmail.com" class="social-link" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:+84903122065" class="social-link" title="Phone">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <p>Scroll Down</p>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Professional Profile</span></h2>
+                <div class="about-grid">
+                    <div class="about-card glass">
+                        <div class="card-icon"><i class="fa-solid fa-user-gear"></i></div>
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am a Software Engineering student at <strong>Duy Tan University</strong> (Expected Graduation: 2026). I have a deep passion for mobile systems, client-server architectures, and real-time networking.
+                        </p>
+                        <p>
+                            As a proactive self-learner, I enjoy reading official documentation, exploring API systems, and architecting software components independently. I focus on writing clean, scalable Dart code using Clean Architecture.
+                        </p>
+                    </div>
+                    <div class="about-card glass">
+                        <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Education</h3>
+                        <div class="edu-item">
+                            <span class="edu-year">2022 - 2026 (Expected)</span>
+                            <h4>Bachelor of Software Engineering</h4>
+                            <p class="edu-school">Duy Tan University (DTU)</p>
+                            <p class="edu-desc">Deep-dive into Object-Oriented Programming, Data Structures & Algorithms, Database Management Systems, and Software Architecture Patterns.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Technical Skills</span></h2>
+                <div class="skills-grid">
+                    <div class="skills-card glass">
+                        <div class="skills-category-header">
+                            <i class="fa-brands fa-flutter color-flutter"></i>
+                            <h3>Frontend & Mobile</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Flutter SDK</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Dart Language</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">State Management (Provider)</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">MapLibre GL & Flutter Map</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">REST API Integration (Dio/Http)</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Responsive Design (ScreenUtil)</span><span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-card glass">
+                        <div class="skills-category-header">
+                            <i class="fa-solid fa-server color-node"></i>
+                            <h3>Backend Core</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Node.js</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Express.js</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Socket.IO (WebSockets)</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">RESTful API Design</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Server-side Validation</span><span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-card glass">
+                        <div class="skills-category-header">
+                            <i class="fa-solid fa-cloud-database color-db"></i>
+                            <h3>Cloud & Database</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">MongoDB Atlas (NoSQL)</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Supabase Storage</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Cloudinary Media</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Render Hosting</span><span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-card glass">
+                        <div class="skills-category-header">
+                            <i class="fa-solid fa-screwdriver-wrench color-tools"></i>
+                            <h3>Tools & Integrations</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Git / GitHub</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Postman Client</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Agora RTC (Audio/Video Calls)</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Firebase Cloud Messaging</span><span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Background Service / Isolates</span><span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="soft-skills-wrapper glass">
+                    <h3 class="soft-skills-title"><i class="fa-solid fa-brain"></i> Soft Skills</h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-item">
+                            <h5>Self-learning & Research</h5>
+                            <p>Ability to independently read official technical documentations and apply new libraries or SDKs rapidly.</p>
+                        </div>
+                        <div class="soft-skill-item">
+                            <h5>Problem Solving</h5>
+                            <p>Strong logical thinking and structured debugging skills to locate and resolve complex edge-case bugs.</p>
+                        </div>
+                        <div class="soft-skill-item">
+                            <h5>Teamwork & Communication</h5>
+                            <p>Effective collaboration, active listening, and sharing technical ideas clearly with developers and stakeholders.</p>
+                        </div>
+                        <div class="soft-skill-item">
+                            <h5>Time Management</h5>
+                            <p>Prioritizing key tasks, milestones, and planning sprints to meet strict deadlines in fast-paced teams.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Featured Projects</span></h2>
+                <div class="projects-list">
+                    
+                    <!-- PROJECT 1: TRAVELGLAI -->
+                    <div class="project-card glass">
+                        <div class="project-header">
+                            <div class="project-title-wrapper">
+                                <span class="project-badge badge-group">Group Project</span>
+                                <h3>TravelGLAI - Gia Lai Tourism App</h3>
+                            </div>
+                            <span class="project-role"><i class="fa-solid fa-code"></i> Mobile Developer</span>
+                        </div>
+                        <p class="project-desc">
+                            A smart Geographic Information System (GIS) tourist companion application. It helps users discover attractions in Gia Lai, navigate with step-by-step route guidance, schedule itineraries with AI recommendations, and preview destinations in 360° VR views.
+                        </p>
+                        <div class="project-meta-grid">
+                            <div><strong>Architecture:</strong> Clean Architecture (App-Domain-Data), Client-Server</div>
+                            <div><strong>Tech Stack:</strong> Flutter SDK (Dart), Provider, MapLibre GL & Flutter Map, Geolocator & Compass, WebView (Pannellum JS), Google Sign-In, Android Foreground Service, Weather API.</div>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Key Features & Technical Contributions:</h4>
+                            <ul>
+                                <li>
+                                    <strong>GIS Bounding & GeoJSON Masking:</strong> Parsed offline GeoJSON coordinates to engineer camera pan constraints and construct an inverted polygon mask overlay (45% dimming, glowing blue border) for the targeted province.
+                                </li>
+                                <li>
+                                    <strong>2.5D Route Navigation Engine:</strong> Architected a turn-by-turn navigation engine featuring 2.5D perspective tilt (50°), route-locked bearing, and a custom route-snapping algorithm to eliminate GPS jitter.
+                                </li>
+                                <li>
+                                    <strong>Foreground Services & VR Tours:</strong> Integrated Android background services (`flutter_foreground_task`) for real-time status-bar directions and developed interactive 360° VR tours using custom Pannellum webview bindings.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 2: SOCIAL NETWORK APP -->
+                    <div class="project-card glass">
+                        <div class="project-header">
+                            <div class="project-title-wrapper">
+                                <span class="project-badge badge-personal">Personal Project</span>
+                                <h3>Social Network App</h3>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/bachocodehihi/SocialNetwork" target="_blank" class="project-link-btn" title="View Source Code">
+                                    <i class="fa-brands fa-github"></i> Source
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-subheader">
+                            <span class="project-role"><i class="fa-solid fa-code"></i> Flutter Mobile & Backend Integration Developer</span>
+                        </div>
+                        <p class="project-desc">
+                            A real-time messaging, calling, and sharing social platform built from scratch. It features rich multimedia chats, secure high-definition voice and video calls, background notifications, and optimized cloud content delivery.
+                        </p>
+                        <div class="project-meta-grid">
+                            <div><strong>Architecture:</strong> Clean Architecture, Client-Server Model</div>
+                            <div><strong>Tech Stack:</strong> Flutter, Provider, Dio, Shared Preferences, Socket.io Client, Agora RTC SDK, FCM, Flutter Local Notifications, Node.js (Express), MongoDB Atlas, Supabase, Cloudinary.</div>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Key Features & Technical Contributions:</h4>
+                            <ul>
+                                <li>
+                                    <strong>Clean Architecture & State:</strong> Applied Repository Pattern to decouple UI from business logic and used Provider to manage state lifecycles and optimize screen rebuilds.
+                                </li>
+                                <li>
+                                    <strong>Real-time Chat & HD RTC Calls:</strong> Built a bi-directional Socket.io sync engine (edit/recall, link previews) and secured HD voice/video channels using Agora RTC with Node.js dynamic token generation.
+                                </li>
+                                <li>
+                                    <strong>Background Services & Micro-Storage:</strong> Developed background Isolate entry points for FCM to handle real-time notifications when the app is killed, and optimized hosting costs using MongoDB, Supabase, and Cloudinary.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Get In Touch</span></h2>
+                <div class="contact-card glass">
+                    <p class="contact-intro">
+                        I am actively seeking a <strong>Mobile Developer Internship</strong> where I can contribute to production-grade applications, collaborate with experienced engineers, and grow. Let's connect!
+                    </p>
+                    <div class="contact-methods">
+                        <a href="tel:+84903122065" class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span>Call Me</span>
+                                <strong>(+84) 903 122 065</strong>
+                            </div>
+                        </a>
+                        <a href="mailto:quybach2611@gmail.com" class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email Me</span>
+                                <strong>quybach2611@gmail.com</strong>
+                            </div>
+                        </a>
+                        <a href="https://github.com/bachocodehihi" target="_blank" class="contact-item">
+                            <i class="fa-brands fa-github"></i>
+                            <div>
+                                <span>Explore Code</span>
+                                <strong>github.com/bachocodehihi</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RESUME/CV MODAL VIEW (FOR DISPLAY & PRINT) -->
+    <div class="cv-view-modal" id="cv-modal">
+        <div class="cv-modal-header no-print">
+            <button class="btn btn-secondary" id="btn-close-cv">
+                <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+            </button>
+            <button class="btn btn-primary" id="btn-print-cv">
+                <i class="fa-solid fa-print"></i> Print or Save as PDF
+            </button>
+        </div>
+
+        <div class="cv-paper-container">
+            <!-- A4 RESUME SHEET -->
+            <div class="cv-paper">
+                <div class="cv-grid">
+                    
+                    <!-- LEFT COLUMN (Sidebar) -->
+                    <div class="cv-sidebar">
+                        <div class="cv-profile">
+                            <h1 class="cv-name">DO QUY BACH</h1>
+                            <p class="cv-title">FLUTTER INTERN</p>
+                        </div>
+
+                        <div class="cv-section">
+                            <h2 class="cv-section-title">CONTACT</h2>
+                            <ul class="cv-contact-list">
+                                <li><i class="fa-solid fa-phone"></i> (+84) 903 122 065</li>
+                                <li><i class="fa-solid fa-envelope"></i> quybach2611@gmail.com</li>
+                                <li><i class="fa-brands fa-github"></i> github.com/bachocodehihi</li>
+                                <li><i class="fa-solid fa-globe"></i> bachocodehihi.github.io/portfolio</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-section">
+                            <h2 class="cv-section-title">EDUCATION</h2>
+                            <div class="cv-edu-item">
+                                <h3>Bachelor of Software Engineering</h3>
+                                <p class="cv-edu-school">Duy Tan University</p>
+                                <p class="cv-edu-date">Expected 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="cv-section">
+                            <h2 class="cv-section-title">TECHNICAL SKILLS</h2>
+                            <div class="cv-skills-group">
+                                <h3>Frontend</h3>
+                                <p>Flutter, Dart, Provider, MapLibre GL, Dio, FCM, Local Notifications</p>
+                            </div>
+                            <div class="cv-skills-group">
+                                <h3>Backend Core</h3>
+                                <p>Node.js, Express.js, Socket.IO</p>
+                            </div>
+                            <div class="cv-skills-group">
+                                <h3>Cloud & Database</h3>
+                                <p>MongoDB Atlas, Supabase, Cloudinary, Render</p>
+                            </div>
+                            <div class="cv-skills-group">
+                                <h3>Tools</h3>
+                                <p>Git/GitHub, Postman, Agora RTC SDK, RESTful API Design</p>
+                            </div>
+                        </div>
+
+                        <div class="cv-section">
+                            <h2 class="cv-section-title">SOFT SKILLS</h2>
+                            <ul class="cv-bullet-list">
+                                <li>Self-learning & Research</li>
+                                <li>Problem Solving</li>
+                                <li>Teamwork & Communication</li>
+                                <li>Time Management</li>
+                                <li>Adaptability</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN (Main Content) -->
+                    <div class="cv-main">
+                        <div class="cv-section">
+                            <h2 class="cv-section-title main-title">PROFESSIONAL PROFILE</h2>
+                            <p class="cv-summary">
+                                Final-year Software Engineering student with hands-on experience building real-time social networking mobile applications using Flutter and Node.js. Solid foundation in RESTful APIs, WebSockets (Socket.IO), and MongoDB. Passionate about mobile development and backend integration, with the ability to quickly learn and deliver end-to-end features. A proactive self-learner with strong ability to read technical documentation and build projects independently.
+                            </p>
+                            <p class="cv-summary-meta">
+                                <strong>Interests:</strong> Mobile architecture, client-server systems, and real-time applications.<br>
+                                <strong>Objective:</strong> Seeking a Mobile Developer Internship to contribute to real-world products and grow into a full-fledged software engineer.
+                            </p>
+                        </div>
+
+                        <div class="cv-section">
+                            <h2 class="cv-section-title main-title">PROJECTS</h2>
+                            
+                            <!-- PROJECT 1 -->
+                            <div class="cv-project-item">
+                                <div class="cv-project-header">
+                                    <h3>Project: TravelGLAI - Gia Lai Tourism App (Group project)</h3>
+                                    <span class="cv-project-role">Mobile Developer</span>
+                                </div>
+                                <p class="cv-project-arch">
+                                    <strong>Architecture:</strong> Clean Architecture, Client-Server Model | 
+                                    <strong>Tech stack:</strong> Flutter SDK (Dart), Provider, MapLibre GL & Flutter Map (GIS Mapping), Geolocator & Compass, WebView Flutter (360° VR Tours), Google Sign-In SDK, Http Package, Flutter Localizations & Intl, Open-Meteo Weather API.
+                                </p>
+                                <ul class="cv-bullet-list project-bullets">
+                                    <li>
+                                        <strong>GIS Bounding & GeoJSON Masking:</strong> Parsed offline GeoJSON coordinates to engineer camera pan constraints and construct an inverted polygon mask overlay (45% dimming) for the targeted province.
+                                    </li>
+                                    <li>
+                                        <strong>2.5D Route Navigation Engine:</strong> Architected a turn-by-turn navigation engine featuring 2.5D perspective tilt (50°), route-locked bearing, and custom route-snapping to eliminate GPS jitter.
+                                    </li>
+                                    <li>
+                                        <strong>Foreground Services & VR Tours:</strong> Integrated background services (`flutter_foreground_task`) for real-time status notifications and developed interactive 360° VR tours using custom Pannellum webview bindings.
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- PROJECT 2 -->
+                            <div class="cv-project-item">
+                                <div class="cv-project-header">
+                                    <h3>Project: Social Network App (Personal project)</h3>
+                                    <span class="cv-project-role">Mobile & API Developer</span>
+                                </div>
+                                <p class="cv-project-arch">
+                                    <strong>Architecture:</strong> Clean Architecture (App-Domain-Data), Client-Server |
+                                    <strong>Tech stack:</strong> Flutter, Provider, Dio, Shared Preferences, Socket.io, Agora RTC, FCM, Flutter Local Notifications, MongoDB Atlas, Supabase Storage, Cloudinary, Node.js (Express).
+                                </p>
+                                <ul class="cv-bullet-list project-bullets">
+                                    <li>
+                                        <strong>Clean Architecture & State:</strong> Applied Repository Pattern to decouple UI from business logic and used Provider to manage state lifecycles and optimize screen rebuilds.
+                                    </li>
+                                    <li>
+                                        <strong>Real-time Chat & HD RTC Calls:</strong> Built a bi-directional Socket.io sync engine (edit/recall, link previews) and secured HD voice/video channels using Agora RTC with Node.js dynamic token generation.
+                                    </li>
+                                    <li>
+                                        <strong>Background Services & Micro-Storage:</strong> Developed background Isolate entry points for FCM to handle real-time notifications when the app is killed, and optimized hosting costs using MongoDB, Supabase, and Cloudinary.
+                                    </li>
+                                </ul>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer no-print">
+        <div class="container">
+            <p>&copy; 2026 Do Quy Bach. Crafted with <i class="fa-solid fa-heart color-heart"></i> & Vanilla Web Stack.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
